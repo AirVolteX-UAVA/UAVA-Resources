@@ -1,0 +1,10 @@
+<launch>
+	<node pkg="point_cloud_converter" name="point_cloud_converter" type="point_cloud_converter_node" >
+		<remap from="points2_in" to="/camera/depth/color/points"/>
+		<remap from="points_out" to="/lee_shit" />
+		<!--
+		<remap from="points2_in" to="velodyne_points"/>
+		<remap from="points_out" to="velodyne_points" />
+		-->
+	</node>
+</launch>
