@@ -1,1 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="442" viewBox="0 0 880 442" role="img" aria-labelledby="title"><title id="title">视觉、任务程序与飞控的协作关系</title><defs><marker id="end" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="m2 1 5 3-5 3" fill="none" stroke="#668ab8" stroke-width="1.5" stroke-linejoin="round"/></marker></defs><rect width="100%" height="100%" rx="18" fill="#f7faff"/><g font-family="Microsoft YaHei, PingFang SC, sans-serif"><rect x="20" y="20" width="840" height="155" rx="14" fill="#fff" stroke="#dce7f5"/><text x="40" y="52" text-anchor="start" font-size="17" font-weight="600" fill="#254d7d">图像与识别结果</text><rect x="44" y="81" width="185" height="65" rx="11" fill="#fff" stroke="#cfdded"/><text x="136.5" y="108.5" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">相机取图</text><text x="136.5" y="134.5" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">V4L2 · OpenCV</text><rect x="300" y="81" width="230" height="65" rx="11" fill="#fff" stroke="#cfdded"/><text x="415.0" y="108.5" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">独立视觉节点</text><text x="415.0" y="134.5" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">识别 · 标定 · 坐标转换</text><rect x="623" y="81" width="210" height="65" rx="11" fill="#eaf2ff" stroke="#b8d0f0"/><text x="728.0" y="108.5" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">任务程序</text><text x="728.0" y="134.5" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">步骤 · 超时 · 异常</text><path d="M229 114H300" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)"/><path d="M530 114H623" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)"/><text x="575" y="97" text-anchor="middle" font-size="14" font-weight="400" fill="#536c8a">ROS结果</text><rect x="20" y="220" width="840" height="155" rx="14" fill="#fff" stroke="#dce7f5"/><text x="40" y="252" text-anchor="start" font-size="17" font-weight="600" fill="#254d7d">飞控通信</text><rect x="300" y="283" width="230" height="65" rx="11" fill="#fff" stroke="#cfdded"/><text x="415.0" y="310.5" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">PX4</text><text x="415.0" y="336.5" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">实机或仿真</text><rect x="623" y="283" width="210" height="65" rx="11" fill="#fff" stroke="#cfdded"/><text x="728.0" y="310.5" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">MAVROS</text><text x="728.0" y="336.5" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">ROS与飞控通信接口</text><path d="M700 146V283" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)"/><text x="668" y="200" text-anchor="end" font-size="14" font-weight="400" fill="#536c8a">控制目标</text><path d="M623 302H530" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)"/><path d="M530 331H623" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="6 5"/><path d="M782 283V146" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="6 5"/><text x="797" y="200" text-anchor="start" font-size="14" font-weight="400" fill="#536c8a">状态反馈</text><text x="440" y="414" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">实线：图像、识别结果或控制目标；虚线：状态反馈</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="442" viewBox="0 0 880 442" role="img" aria-labelledby="title">
+  <title id="title">视觉、任务程序与飞控的协作关系</title>
+  <defs>
+    <marker id="end" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse">
+      <path d="m2 1 5 3-5 3" fill="none" stroke="#668ab8" stroke-width="1.5" stroke-linejoin="round" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" rx="18" fill="#f7faff" />
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <rect x="20" y="20" width="840" height="155" rx="14" fill="#fff" stroke="#dce7f5" />
+    <text x="40" y="52" text-anchor="start" font-size="17" font-weight="600" fill="#254d7d">图像与识别结果</text>
+    <rect x="44" y="81" width="185" height="65" rx="11" fill="#fff" stroke="#cfdded" />
+    <text x="136.5" y="108.5" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">相机取图</text>
+    <text x="136.5" y="134.5" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">V4L2 · OpenCV</text>
+    <rect x="300" y="81" width="230" height="65" rx="11" fill="#fff" stroke="#cfdded" />
+    <text x="415.0" y="108.5" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">独立视觉节点</text>
+    <text x="415.0" y="134.5" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">识别 · 标定 · 坐标转换</text>
+    <rect x="623" y="81" width="210" height="65" rx="11" fill="#eaf2ff" stroke="#b8d0f0" />
+    <text x="728.0" y="108.5" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">任务程序</text>
+    <text x="728.0" y="134.5" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">步骤 · 超时 · 异常</text>
+    <text x="576.5" y="97" text-anchor="middle" font-size="14" font-weight="400" fill="#536c8a">ROS结果</text>
+    <rect x="20" y="220" width="840" height="155" rx="14" fill="#fff" stroke="#dce7f5" />
+    <text x="40" y="252" text-anchor="start" font-size="17" font-weight="600" fill="#254d7d">飞控通信</text>
+    <rect x="300" y="283" width="230" height="65" rx="11" fill="#fff" stroke="#cfdded" />
+    <text x="415.0" y="310.5" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">PX4</text>
+    <text x="415.0" y="336.5" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">实机或仿真</text>
+    <rect x="623" y="283" width="210" height="65" rx="11" fill="#fff" stroke="#cfdded" />
+    <text x="728.0" y="310.5" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">MAVROS</text>
+    <text x="728.0" y="336.5" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">ROS与飞控通信接口</text>
+    <text x="672" y="219" text-anchor="end" font-size="14" font-weight="400" fill="#536c8a">控制目标</text>
+    <text x="784" y="219" text-anchor="start" font-size="14" font-weight="400" fill="#536c8a">状态反馈</text>
+    <text x="440" y="414" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">实线：图像、识别结果或控制目标；虚线：状态反馈</text>
+    <path d="M229 113.5H300" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)" />
+    <path d="M530 113.5H623" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)" />
+    <path d="M686 146V283" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)" />
+    <path d="M623 301H530" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)" />
+    <path d="M530 330H623" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="6 5" />
+    <path d="M770 283V146" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="6 5" />
+  </g>
+</svg>
