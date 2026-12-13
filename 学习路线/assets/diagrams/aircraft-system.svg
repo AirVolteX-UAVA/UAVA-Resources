@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="494" viewBox="0 0 880 494" role="img" aria-labelledby="title">
+  <title id="title">飞机供电关系和通信关系，分别查看</title>
+  <defs>
+    <marker id="end" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse">
+      <path d="m2 1 5 3-5 3" fill="none" stroke="#668ab8" stroke-width="1.5" stroke-linejoin="round" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" rx="18" fill="#f7faff" />
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <rect x="20" y="20" width="330" height="414" rx="14" fill="#fff" stroke="#dce7f5" />
+    <text x="40" y="52" text-anchor="start" font-size="17" font-weight="600" fill="#254d7d">供电关系</text>
+    <rect x="370" y="20" width="490" height="414" rx="14" fill="#fff" stroke="#dce7f5" />
+    <text x="390" y="52" text-anchor="start" font-size="17" font-weight="600" fill="#254d7d">信号与数据关系</text>
+    <rect x="60" y="86" width="250" height="64" rx="11" fill="#eaf2ff" stroke="#b8d0f0" />
+    <text x="185.0" y="124.0" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">电池与配电</text>
+    <rect x="40" y="210" width="130" height="90" rx="11" fill="#fff" stroke="#cfdded" />
+    <text x="105.0" y="238.0" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">动力供电</text>
+    <text x="105.0" y="264.0" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">电调</text>
+    <text x="105.0" y="288.0" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">电机</text>
+    <rect x="200" y="210" width="130" height="90" rx="11" fill="#fff" stroke="#cfdded" />
+    <text x="265" y="238.0" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">设备供电</text>
+    <text x="265" y="264.0" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">飞控与机载电脑</text>
+    <text x="265" y="288.0" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">相机等设备</text>
+    <text x="185" y="355" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">电压、极性与稳压方式</text>
+    <text x="185" y="381" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">按实际设备手册核对</text>
+    <rect x="405" y="86" width="185" height="74" rx="11" fill="#fff" stroke="#cfdded" />
+    <text x="497.5" y="118.0" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">定位与接收机</text>
+    <text x="497.5" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">定位 · 遥控输入</text>
+    <rect x="650" y="86" width="175" height="74" rx="11" fill="#eaf2ff" stroke="#b8d0f0" />
+    <text x="737.5" y="129.0" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">PX4飞控</text>
+    <rect x="405" y="280" width="185" height="90" rx="11" fill="#fff" stroke="#cfdded" />
+    <text x="497.5" y="308.0" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">相机与机载电脑</text>
+    <text x="497.5" y="334.0" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">视觉节点</text>
+    <text x="497.5" y="358.0" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">任务程序</text>
+    <rect x="650" y="280" width="175" height="90" rx="11" fill="#fff" stroke="#cfdded" />
+    <text x="737.5" y="320.0" text-anchor="middle" font-size="18" font-weight="600" fill="#1e416c">地面站</text>
+    <text x="737.5" y="346.0" text-anchor="middle" font-size="15" font-weight="400" fill="#536c8a">QGC · 数传</text>
+    <text x="596" y="199" text-anchor="middle" font-size="14" font-weight="400" fill="#536c8a">MAVROS / MAVLink</text>
+    <text x="755" y="224" text-anchor="start" font-size="14" font-weight="400" fill="#536c8a">数传</text>
+    <path d="M32 465h30" stroke="#668ab8" stroke-width="2" />
+    <path d="M180 465h30" stroke="#668ab8" stroke-width="2" stroke-dasharray="6 4" />
+    <text x="72" y="470" text-anchor="start" font-size="14" font-weight="400" fill="#536c8a">供电关系</text>
+    <text x="220" y="470" text-anchor="start" font-size="14" font-weight="400" fill="#536c8a">信号与数据</text>
+    <path d="M185 150V180H105V210" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)" />
+    <path d="M185 180H265V210" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)" />
+    <path d="M590 123H650" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="6 5" />
+    <path d="M497.5 280V210H695V160" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="6 5" marker-start="url(#end)" />
+    <path d="M737.5 160V280" fill="none" stroke="#668ab8" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="6 5" marker-start="url(#end)" />
+  </g>
+</svg>
