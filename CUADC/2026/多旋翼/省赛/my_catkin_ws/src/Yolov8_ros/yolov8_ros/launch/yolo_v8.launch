@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<launch>
+
+  <!-- Load Parameter -->
+  <arg name="image_topic" default="/camera/rgb/image_raw" />
+  <arg name="camera_frame" default="camera_link" />
+  <arg name="weight_path" default="$(find yolov8_ros)/weights/best.pt" />
+  <arg name="use_cpu" default="true" />
+  <arg name="conf" default="0.3" />
+  <arg name="publish_conf" default="0.75" />
+  <arg name="imgsz" default="640" />
+  <arg name="visualize" default="true" />
+  
+  <param name="use_cpu" value="$(arg use_cpu)" />
+
+  <!-- Start yolov5 and ros wrapper -->
+  <node pkg="yolov8_ros" type="yolo_v81.py" name="yolov8_ros" output="screen" >
+    <param name="weight_path"       value="$(arg weight_path)"/>
+    <param name="image_topic"       value="$(arg image_topic)" />
+    <param name="pub_topic"         value="/yolov8/BoundingBoxes" />
+    <param name="camera_frame"       value="$(arg camera_frame)"/>
+    <param name="visualize"       value="$(arg visualize)"/>
+    <param name="conf"              value="$(arg conf)" />
+    <param name="publish_conf"      value="$(arg publish_conf)" />
+    <param name="imgsz"             value="$(arg imgsz)" />
+  </node>
+
+</launch>

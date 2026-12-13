@@ -1,0 +1,899 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="scence55">
+  <gazebo>
+    <static>true</static>
+  </gazebo>
+
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-1.77635683940025E-15 -0.005 0"
+        rpy="0 0 0" />
+      <mass
+        value="5600" />
+      <inertia
+        ixx="29866.7133333334"
+        ixy="-1.60464234492489E-14"
+        ixz="-2.05169214950729E-12"
+        iyy="2316533.33333334"
+        iyz="-7.77156117237611E-17"
+        izz="2286666.71333334" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/base_link.dae" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/base_link.dae" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="da_3">
+    <inertial>
+      <origin
+        xyz="0 -0.005 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.490873852123405" />
+      <inertia
+        ixx="0.00192156660029141"
+        ixy="-5.92873789083516E-37"
+        ixz="0"
+        iyy="0.0038349519697141"
+        iyz="-7.18284291294901E-38"
+        izz="0.00192156660029141" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da_3_joint"
+    type="fixed">
+    <origin
+      xyz="6.4957 0.01 -2.07"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="da_3" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="da_3_b">
+    <inertial>
+      <origin
+        xyz="0 0.14 0"
+        rpy="0 0 0" />
+      <mass
+        value="1.2016591899981" />
+      <inertia
+        ixx="0.0187834352136578"
+        ixy="6.01853107621011E-34"
+        ixz="-8.82880229219644E-34"
+        iyy="0.019541982577344"
+        iyz="-7.5511889640774E-19"
+        izz="0.0187834352136578" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da_3_b.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da_3_b.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da_3_b_j"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="da_3" />
+    <child
+      link="da_3_b" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="da_2">
+    <inertial>
+      <origin
+        xyz="0 -0.005 2.77555756156289E-17"
+        rpy="0 0 0" />
+      <mass
+        value="0.31415926535898" />
+      <inertia
+        ixx="0.00078801615727544"
+        ixy="-3.03551380010761E-37"
+        ixz="0"
+        iyy="0.0015707963267949"
+        iyz="4.12734997025323E-37"
+        izz="0.000788016157275441" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da_2_joint"
+    type="fixed">
+    <origin
+      xyz="8.8505 0.01 -0.19962"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="da_2" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="da_2_b">
+    <inertial>
+      <origin
+        xyz="0 0.14 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.966039740978857" />
+      <inertia
+        ixx="0.0123230444458615"
+        ixy="-6.03114853766628E-34"
+        ixz="-3.59942347838846E-34"
+        iyy="0.0101554927770402"
+        iyz="3.00926553810506E-34"
+        izz="0.0123230444458615" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da_2_b.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da_2_b.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da_2_b_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="da_2" />
+    <child
+      link="da_2_b" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="da_1">
+    <inertial>
+      <origin
+        xyz="0 -0.005 -2.22044604925031E-16"
+        rpy="0 0 0" />
+      <mass
+        value="0.176714586764426" />
+      <inertia
+        ixx="0.000249977509193845"
+        ixy="-1.2806073844204E-37"
+        ixz="0"
+        iyy="0.000497009775274948"
+        iyz="0"
+        izz="0.000249977509193844" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da_1_joint"
+    type="fixed">
+    <origin
+      xyz="6.9367 0.01 1.0102"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="da_1" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="da_1_b">
+    <inertial>
+      <origin
+        xyz="-2.77555756156289E-17 0.14 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.730420291959626" />
+      <inertia
+        ixx="0.00767397819240082"
+        ixy="-2.62814784813316E-34"
+        ixz="-1.13888008495885E-34"
+        iyy="0.00439165200540725"
+        iyz="2.6597545833897E-33"
+        izz="0.00767397819240082" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da_1_b.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da_1_b.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da_1_b_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="da_1" />
+    <child
+      link="da_1_b" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="da11">
+    <inertial>
+      <origin
+        xyz="-3.5527136788005E-15 -0.005 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.31415926535898" />
+      <inertia
+        ixx="0.00078801615727544"
+        ixy="-3.03551380010761E-37"
+        ixz="0"
+        iyy="0.0015707963267949"
+        iyz="4.12734997025323E-37"
+        izz="0.000788016157275441" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da11.dae" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da11.dae" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da11_joint"
+    type="fixed">
+    <origin
+      xyz="31.087 0.01 -2.7765"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="da11" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="da11_b">
+    <inertial>
+      <origin
+        xyz="-3.5527136788005E-15 0.065 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.48301987048943" />
+      <inertia
+        ixx="0.00344453545142774"
+        ixy="-1.50778713441657E-34"
+        ixz="-1.79971173919423E-34"
+        iyy="0.00507774638852012"
+        iyz="7.52316384526264E-35"
+        izz="0.00344453545142774" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da11_b.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da11_b.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da11_b_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="da11" />
+    <child
+      link="da11_b" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="da22">
+    <inertial>
+      <origin
+        xyz="0 -0.005 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.31415926535898" />
+      <inertia
+        ixx="0.00078801615727544"
+        ixy="-3.03551380010761E-37"
+        ixz="0"
+        iyy="0.0015707963267949"
+        iyz="4.12734997025323E-37"
+        izz="0.000788016157275441" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da22.dae" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da22.dae" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da22_joint"
+    type="fixed">
+    <origin
+      xyz="31.964 0.01 1.0317"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="da22" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="da22_b">
+    <inertial>
+      <origin
+        xyz="0 0.065 -2.22044604925031E-16"
+        rpy="0 0 0" />
+      <mass
+        value="0.48301987048943" />
+      <inertia
+        ixx="0.00344453545142774"
+        ixy="-1.50778713441657E-34"
+        ixz="-1.79971173919423E-34"
+        iyy="0.00507774638852012"
+        iyz="7.52316384526264E-35"
+        izz="0.00344453545142774" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da22_b.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da22_b.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da22_b_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="da22" />
+    <child
+      link="da22_b" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="da33">
+    <inertial>
+      <origin
+        xyz="-3.5527136788005E-15 -0.005 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.31415926535898" />
+      <inertia
+        ixx="0.00078801615727544"
+        ixy="-3.03551380010761E-37"
+        ixz="0"
+        iyy="0.0015707963267949"
+        iyz="4.12734997025323E-37"
+        izz="0.000788016157275441" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da33.dae" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da33.dae" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da33_joint"
+    type="fixed">
+    <origin
+      xyz="32.276 0.01 -1.0826"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="da33" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="da33_b">
+    <inertial>
+      <origin
+        xyz="0 0.065 2.22044604925031E-16"
+        rpy="0 0 0" />
+      <mass
+        value="0.48301987048943" />
+      <inertia
+        ixx="0.00344453545142774"
+        ixy="-1.50778713441657E-34"
+        ixz="-1.79971173919423E-34"
+        iyy="0.00507774638852012"
+        iyz="7.52316384526264E-35"
+        izz="0.00344453545142774" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da33_b.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da33_b.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da33_b_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="da33" />
+    <child
+      link="da33_b" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="da44">
+    <inertial>
+      <origin
+        xyz="0 -0.005 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.31415926535898" />
+      <inertia
+        ixx="0.00078801615727544"
+        ixy="-3.03551380010761E-37"
+        ixz="0"
+        iyy="0.0015707963267949"
+        iyz="4.12734997025323E-37"
+        izz="0.000788016157275441" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da44.dae" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da44.dae" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da44_joint"
+    type="fixed">
+    <origin
+      xyz="32.548 0.01 2.5671"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="da44" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="da44_b">
+    <inertial>
+      <origin
+        xyz="-3.5527136788005E-15 0.065 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.48301987048943" />
+      <inertia
+        ixx="0.00344453545142774"
+        ixy="-1.50778713441657E-34"
+        ixz="-1.79971173919423E-34"
+        iyy="0.00507774638852012"
+        iyz="7.52316384526264E-35"
+        izz="0.00344453545142774" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da44_b.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da44_b.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da44_b_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="da44" />
+    <child
+      link="da44_b" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="da55">
+    <inertial>
+      <origin
+        xyz="0 -0.005 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.31415926535898" />
+      <inertia
+        ixx="0.00078801615727544"
+        ixy="-3.03551380010761E-37"
+        ixz="0"
+        iyy="0.0015707963267949"
+        iyz="4.12734997025323E-37"
+        izz="0.000788016157275441" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da55.dae" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da55.dae" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da55_joint"
+    type="fixed">
+    <origin
+      xyz="33.7226579313911 0.00999999999999901 0.222116842998719"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="da55" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="da55_b">
+    <inertial>
+      <origin
+        xyz="-3.5527136788005E-15 0.065 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.48301987048943" />
+      <inertia
+        ixx="0.00344453545142774"
+        ixy="-1.50778713441657E-34"
+        ixz="-1.79971173919423E-34"
+        iyy="0.00507774638852012"
+        iyz="7.52316384526264E-35"
+        izz="0.00344453545142774" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da55_b.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://scence55/meshes/da55_b.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="da55_b_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="da55" />
+    <child
+      link="da55_b" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+</robot>

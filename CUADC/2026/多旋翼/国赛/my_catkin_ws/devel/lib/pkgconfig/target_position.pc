@@ -1,0 +1,8 @@
+prefix=/home/lxx/my_catkin_ws/devel
+
+Name: target_position
+Description: Description of target_position
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
