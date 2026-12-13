@@ -1,0 +1,244 @@
+CMake Warning (dev) in CMakeLists.txt:
+  No project() command is present.  The top-level CMakeLists.txt file must
+  contain a literal, direct call to the project() command.  Add a line of
+  code such as
+
+    project(ProjectName)
+
+  near the top of the file, but after cmake_minimum_required().
+
+  CMake is pretending there is a "project(Project)" command on the first
+  line.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Using CATKIN_DEVEL_PREFIX: /home/lxx/my_catkin_ws/devel
+-- Using CMAKE_PREFIX_PATH: /opt/ros/noetic
+-- This workspace overlays: /opt/ros/noetic
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using Debian Python package layout
+-- Using empy: /usr/lib/python3/dist-packages/em.py
+-- Using CATKIN_ENABLE_TESTING: ON
+-- Call enable_testing()
+-- Using CATKIN_TEST_RESULTS_DIR: /home/lxx/my_catkin_ws/build/test_results
+-- Forcing gtest/gmock from source, though one was otherwise available.
+-- Found gtest sources under '/usr/src/googletest': gtests will be built
+-- Found gmock sources under '/usr/src/googletest': gmock will be built
+-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+-- Using Python nosetests: /usr/bin/nosetests3
+-- catkin 0.8.12
+-- BUILD_SHARED_LIBS is on
+-- BUILD_SHARED_LIBS is on
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ~~  traversing 9 packages in topological order:
+-- ~~  - marm_moveit_config
+-- ~~  - mobot_urdf
+-- ~~  - my_arm_moveit_config
+-- ~~  - gazebo_plugins
+-- ~~  - offb_pkg
+-- ~~  - target_position
+-- ~~  - scence55
+-- ~~  - yolov8_ros
+-- ~~  - yolov8_ros_msgs
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- +++ processing catkin package: 'marm_moveit_config'
+-- ==> add_subdirectory(marm_moveit_config)
+-- +++ processing catkin package: 'mobot_urdf'
+-- ==> add_subdirectory(mobot_urdf)
+-- +++ processing catkin package: 'my_arm_moveit_config'
+-- ==> add_subdirectory(my_arm_moveit_config)
+-- +++ processing catkin package: 'gazebo_plugins'
+-- ==> add_subdirectory(gazebo_plugins)
+WARNING: package 'gazebo_dev' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Searching for dependencies of ignition-math6
+-- Looking for OGRE...
+-- Found Ogre Ghadamon (1.9.0)
+-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+-- Looking for OGRE_Paging...
+-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+-- Looking for OGRE_Terrain...
+-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+-- Looking for OGRE_Property...
+-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+-- Looking for OGRE_RTShaderSystem...
+-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+-- Looking for OGRE_Volume...
+-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+-- Looking for OGRE_Overlay...
+-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-transport8 -- found version 8.5.1
+-- Searching for dependencies of ignition-transport8
+-- Config-file not installed for ZeroMQ -- checking for pkg-config
+-- Checking for module 'libzmq >= 4'
+--   Found libzmq , version 4.3.2
+-- Checking for module 'uuid'
+--   Found uuid, version 2.34.0
+-- Looking for ignition-msgs5 -- found version 5.11.1
+-- Searching for dependencies of ignition-msgs5
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Checking for module 'tinyxml2'
+--   Found tinyxml2, version 6.2.0
+-- Looking for ignition-msgs5 -- found version 5.11.1
+-- Looking for ignition-common3 -- found version 3.17.1
+-- Searching for dependencies of ignition-common3
+-- Looking for dlfcn.h - found
+-- Looking for libdl - found
+-- Searching for <ignition-common3> component [graphics]
+-- Looking for ignition-common3-graphics -- found version 3.17.1
+-- Searching for dependencies of ignition-common3-graphics
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-fuel_tools4 -- found version 4.9.2
+-- Searching for dependencies of ignition-fuel_tools4
+-- Checking for module 'jsoncpp'
+--   Found jsoncpp, version 1.7.4
+-- Checking for module 'yaml-0.1'
+--   Found yaml-0.1, version 0.2.2
+-- Checking for module 'libzip'
+--   Found libzip, version 1.5.1
+-- Looking for ignition-common3 -- found version 3.17.1
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-msgs5 -- found version 5.11.1
+-- Gazebo version: 11.15
+WARNING: package 'gazebo_msgs' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- +++ processing catkin package: 'offb_pkg'
+-- ==> add_subdirectory(offb_pkg)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- offb_pkg: 1 messages, 0 services
+-- Installing devel-space wrapper /home/lxx/my_catkin_ws/src/offb_pkg/src/block_s.py to /home/lxx/my_catkin_ws/devel/lib/offb_pkg
+-- Installing devel-space wrapper /home/lxx/my_catkin_ws/src/offb_pkg/src/mission.py to /home/lxx/my_catkin_ws/devel/lib/offb_pkg
+-- Installing devel-space wrapper /home/lxx/my_catkin_ws/src/offb_pkg/src/block_c.py to /home/lxx/my_catkin_ws/devel/lib/offb_pkg
+-- Installing devel-space wrapper /home/lxx/my_catkin_ws/src/offb_pkg/src/mission2.py to /home/lxx/my_catkin_ws/devel/lib/offb_pkg
+-- Installing devel-space wrapper /home/lxx/my_catkin_ws/src/offb_pkg/src/mission1.py to /home/lxx/my_catkin_ws/devel/lib/offb_pkg
+-- Installing devel-space wrapper /home/lxx/my_catkin_ws/src/offb_pkg/src/mission3.py to /home/lxx/my_catkin_ws/devel/lib/offb_pkg
+-- Installing devel-space wrapper /home/lxx/my_catkin_ws/src/offb_pkg/src/mission4.py to /home/lxx/my_catkin_ws/devel/lib/offb_pkg
+-- +++ processing catkin package: 'target_position'
+-- ==> add_subdirectory(target_position)
+-- Installing devel-space wrapper /home/lxx/my_catkin_ws/src/target_position/src/target_postion.py to /home/lxx/my_catkin_ws/devel/lib/target_position
+-- Installing devel-space wrapper /home/lxx/my_catkin_ws/src/target_position/src/target_position2.py to /home/lxx/my_catkin_ws/devel/lib/target_position
+-- Installing devel-space wrapper /home/lxx/my_catkin_ws/src/target_position/src/camera_link_create.py to /home/lxx/my_catkin_ws/devel/lib/target_position
+-- +++ processing catkin package: 'scence55'
+-- ==> add_subdirectory(scence55)
+-- +++ processing catkin package: 'yolov8_ros'
+-- ==> add_subdirectory(Yolov8_ros/yolov8_ros)
+-- Installing devel-space wrapper /home/lxx/my_catkin_ws/src/Yolov8_ros/yolov8_ros/scripts/yolo_v81.py to /home/lxx/my_catkin_ws/devel/lib/yolov8_ros
+-- +++ processing catkin package: 'yolov8_ros_msgs'
+-- ==> add_subdirectory(Yolov8_ros/yolov8_ros_msgs)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- yolov8_ros_msgs: 2 messages, 0 services
+-- Configuring done
+CMake Warning at gazebo_plugins/CMakeLists.txt:23 (add_library):
+  Cannot generate a safe runtime search path for target PayloadReleasePlugin
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [liboctomap.so.1.9] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/ros/noetic/lib
+    runtime library [liboctomath.so.1.9] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/ros/noetic/lib
+
+  Some of these libraries may not be found correctly.
+
+
+-- Generating done
+-- Build files have been written to: /home/lxx/my_catkin_ws/build
+Scanning dependencies of target std_msgs_generate_messages_eus
+Scanning dependencies of target geometry_msgs_generate_messages_eus
+Scanning dependencies of target _offb_pkg_generate_messages_check_deps_ctrl_mode
+Scanning dependencies of target sensor_msgs_generate_messages_eus
+Scanning dependencies of target geometry_msgs_generate_messages_cpp
+Scanning dependencies of target std_msgs_generate_messages_cpp
+Scanning dependencies of target sensor_msgs_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_cpp
+Scanning dependencies of target geometry_msgs_generate_messages_nodejs
+Scanning dependencies of target sensor_msgs_generate_messages_py
+Scanning dependencies of target std_msgs_generate_messages_nodejs
+Scanning dependencies of target std_msgs_generate_messages_py
+Scanning dependencies of target sensor_msgs_generate_messages_nodejs
+Scanning dependencies of target geometry_msgs_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_nodejs
+Scanning dependencies of target geometry_msgs_generate_messages_lisp
+Scanning dependencies of target _yolov8_ros_msgs_generate_messages_check_deps_BoundingBoxes
+Scanning dependencies of target sensor_msgs_generate_messages_lisp
+Scanning dependencies of target _yolov8_ros_msgs_generate_messages_check_deps_BoundingBox
+Scanning dependencies of target std_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target _offb_pkg_generate_messages_check_deps_ctrl_mode
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_lisp
+Scanning dependencies of target offb_pkg_generate_messages_cpp
+Scanning dependencies of target offb_pkg_generate_messages_eus
+Scanning dependencies of target offb_pkg_generate_messages_nodejs
+Scanning dependencies of target offb_pkg_generate_messages_py
+Scanning dependencies of target offb_pkg_generate_messages_lisp
+[  4%] Generating C++ code from offb_pkg/ctrl_mode.msg
+[  9%] Generating EusLisp code from offb_pkg/ctrl_mode.msg
+[ 19%] Generating Python from MSG offb_pkg/ctrl_mode
+[ 19%] Generating Javascript code from offb_pkg/ctrl_mode.msg
+[ 23%] Generating Lisp code from offb_pkg/ctrl_mode.msg
+[ 23%] Built target _yolov8_ros_msgs_generate_messages_check_deps_BoundingBox
+[ 23%] Built target _yolov8_ros_msgs_generate_messages_check_deps_BoundingBoxes
+[ 28%] Generating EusLisp manifest code for offb_pkg
+Scanning dependencies of target yolov8_ros_msgs_generate_messages_py
+[ 33%] Generating Python from MSG yolov8_ros_msgs/BoundingBox
+[ 33%] Built target offb_pkg_generate_messages_nodejs
+[ 33%] Built target offb_pkg_generate_messages_lisp
+Scanning dependencies of target yolov8_ros_msgs_generate_messages_cpp
+Scanning dependencies of target yolov8_ros_msgs_generate_messages_eus
+Scanning dependencies of target yolov8_ros_msgs_generate_messages_lisp
+[ 38%] Generating C++ code from yolov8_ros_msgs/BoundingBox.msg
+[ 42%] Generating EusLisp code from yolov8_ros_msgs/BoundingBox.msg
+[ 47%] Generating Lisp code from yolov8_ros_msgs/BoundingBox.msg
+Scanning dependencies of target PayloadReleasePlugin
+[ 47%] Built target offb_pkg_generate_messages_cpp
+[ 52%] Building CXX object gazebo_plugins/CMakeFiles/PayloadReleasePlugin.dir/src/PayloadReleasePlugin.cc.o
+[ 57%] Generating Lisp code from yolov8_ros_msgs/BoundingBoxes.msg
+Scanning dependencies of target yolov8_ros_msgs_generate_messages_nodejs
+[ 61%] Generating Javascript code from yolov8_ros_msgs/BoundingBox.msg
+[ 61%] Built target yolov8_ros_msgs_generate_messages_lisp
+[ 66%] Generating Python msg __init__.py for offb_pkg
+[ 76%] Generating EusLisp code from yolov8_ros_msgs/BoundingBoxes.msg
+[ 76%] Generating Python from MSG yolov8_ros_msgs/BoundingBoxes
+[ 80%] Generating EusLisp manifest code for yolov8_ros_msgs
+[ 85%] Generating C++ code from yolov8_ros_msgs/BoundingBoxes.msg
+[ 90%] Generating Javascript code from yolov8_ros_msgs/BoundingBoxes.msg
+[ 95%] Generating Python msg __init__.py for yolov8_ros_msgs
+[ 95%] Built target offb_pkg_generate_messages_py
+[ 95%] Built target yolov8_ros_msgs_generate_messages_nodejs
+[ 95%] Built target yolov8_ros_msgs_generate_messages_cpp
+[ 95%] Built target yolov8_ros_msgs_generate_messages_py
+[ 95%] Built target offb_pkg_generate_messages_eus
+Scanning dependencies of target offb_pkg_generate_messages
+[ 95%] Built target offb_pkg_generate_messages
+[ 95%] Built target yolov8_ros_msgs_generate_messages_eus
+Scanning dependencies of target yolov8_ros_msgs_generate_messages
+[ 95%] Built target yolov8_ros_msgs_generate_messages
+[100%] Linking CXX shared library /home/lxx/my_catkin_ws/devel/lib/libPayloadReleasePlugin.so
+[100%] Built target PayloadReleasePlugin
+Base path: /home/lxx/my_catkin_ws
+Source space: /home/lxx/my_catkin_ws/src
+Build space: /home/lxx/my_catkin_ws/build
+Devel space: /home/lxx/my_catkin_ws/devel
+Install space: /home/lxx/my_catkin_ws/install
+####
+#### Running command: "cmake /home/lxx/my_catkin_ws/src -DCATKIN_DEVEL_PREFIX=/home/lxx/my_catkin_ws/devel -DCMAKE_INSTALL_PREFIX=/home/lxx/my_catkin_ws/install -G Unix Makefiles" in "/home/lxx/my_catkin_ws/build"
+####
+####
+#### Running command: "make -j8 -l8" in "/home/lxx/my_catkin_ws/build"
+####

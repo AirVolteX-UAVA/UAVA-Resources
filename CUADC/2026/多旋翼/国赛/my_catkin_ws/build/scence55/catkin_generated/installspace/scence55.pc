@@ -1,0 +1,8 @@
+prefix=/home/lxx/my_catkin_ws/install
+
+Name: scence55
+Description: Description of scence55
+Version: 1.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

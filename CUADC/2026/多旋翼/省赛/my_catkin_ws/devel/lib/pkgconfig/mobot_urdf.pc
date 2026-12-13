@@ -1,0 +1,8 @@
+prefix=/home/lxx/my_catkin_ws/devel
+
+Name: mobot_urdf
+Description: Description of mobot_urdf
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

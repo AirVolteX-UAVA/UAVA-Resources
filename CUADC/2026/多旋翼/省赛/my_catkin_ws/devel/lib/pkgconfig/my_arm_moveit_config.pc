@@ -1,0 +1,8 @@
+prefix=/home/lxx/my_catkin_ws/devel
+
+Name: my_arm_moveit_config
+Description: Description of my_arm_moveit_config
+Version: 0.3.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
